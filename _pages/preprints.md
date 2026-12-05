@@ -1705,25 +1705,6 @@ author_profile: true
             </div>
             
             <div>
-                <h3>Asymptotic Generalized Symmetries</h3>
-                <div>
-                    <p><i>T. Daniel Brennan, Michele Del Zotto, Jaipratap Singh Grewal, Andrea Grigoletto, Giorgio Pizzolo</i></p>
-                    <p><b>Published: 2026-12-01</b></p>
-                </div>
-                <div>
-            <p>Categories: hep-th</p>
-                </div>
-                <div>
-                    <p>In this paper we investigate the relationship between asymptotic and generalized symmetries. In the case of electrodynamics, we show that the infrared triangle relating asymptotic symmetries, soft photon theorems and electromagnetic memory is a consequence of the spontaneously broken one-form symmetries whose massless Goldstone bosons are the photons. Based on this analysis, we introduce generalized memories for pairs of dual symmetries with a mixed 't Hooft anomaly. We then turn to axion-electrodynamics and we show that the non-invertible symmetries of axion-electromagnetism become invertible symmetries at asymptotic infinity and derive corresponding soft theorems. In particular, we show that the double soft theorems detect the non-invertible nature of the symmetries of this model.</p>
-                </div>
-                <div>
-                    <a href="https://arxiv.org/abs/2612.02570v1" target="_blank">View on arXiv</a>
-                    <a href="https://arxiv.org/pdf/2612.02570v1" target="_blank">PDF</a>
-                </div>
-                <hr>
-            </div>
-            
-            <div>
                 <h3>A KSW Bound on Quantum Field Theory in de Sitter</h3>
                 <div>
                     <p><i>Dong-Gang Wang</i></p>
@@ -1738,6 +1719,25 @@ author_profile: true
                 <div>
                     <a href="https://arxiv.org/abs/2612.02565v1" target="_blank">View on arXiv</a>
                     <a href="https://arxiv.org/pdf/2612.02565v1" target="_blank">PDF</a>
+                </div>
+                <hr>
+            </div>
+            
+            <div>
+                <h3>Asymptotic Generalized Symmetries</h3>
+                <div>
+                    <p><i>T. Daniel Brennan, Michele Del Zotto, Jaipratap Singh Grewal, Andrea Grigoletto, Giorgio Pizzolo</i></p>
+                    <p><b>Published: 2026-12-01</b></p>
+                </div>
+                <div>
+            <p>Categories: hep-th</p>
+                </div>
+                <div>
+                    <p>In this paper we investigate the relationship between asymptotic and generalized symmetries. In the case of electrodynamics, we show that the infrared triangle relating asymptotic symmetries, soft photon theorems and electromagnetic memory is a consequence of the spontaneously broken one-form symmetries whose massless Goldstone bosons are the photons. Based on this analysis, we introduce generalized memories for pairs of dual symmetries with a mixed 't Hooft anomaly. We then turn to axion-electrodynamics and we show that the non-invertible symmetries of axion-electromagnetism become invertible symmetries at asymptotic infinity and derive corresponding soft theorems. In particular, we show that the double soft theorems detect the non-invertible nature of the symmetries of this model.</p>
+                </div>
+                <div>
+                    <a href="https://arxiv.org/abs/2612.02570v1" target="_blank">View on arXiv</a>
+                    <a href="https://arxiv.org/pdf/2612.02570v1" target="_blank">PDF</a>
                 </div>
                 <hr>
             </div>
