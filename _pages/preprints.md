@@ -14,6 +14,25 @@ author_profile: true
         <h2>Recent News in General Relativity and Quantum Cosmology (gr-qc)</h2>
     
             <div>
+                <h3>Priming black hole perturbations for the strong field</h3>
+                <div>
+                    <p><i>Julio Parra-Martinez, Zihan Zhou</i></p>
+                    <p><b>Published: 2026-12-10</b></p>
+                </div>
+                <div>
+            <p>Categories: gr-qc</p>
+                </div>
+                <div>
+                    <p>We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the domain of convergence of the PN expansion and reproduce the numerical Teukolsky waveform within numerical precision through the Schwarzschild light ring, and to 11 digits through the ISCO of a Kerr black hole of spin $0.9$. Our methods pave the way toward high-precision analytical predictions of extreme-mass-ratio inspirals in the strong-field regime.</p>
+                </div>
+                <div>
+                    <a href="https://arxiv.org/abs/2612.17318v1" target="_blank">View on arXiv</a>
+                    <a href="https://arxiv.org/pdf/2612.17318v1" target="_blank">PDF</a>
+                </div>
+                <hr>
+            </div>
+            
+            <div>
                 <h3>Tachyonic Criticality and Exact Stability Thresholds of Einasto Dark Matter Black Holes</h3>
                 <div>
                     <p><i>Erdem Sucu, İzzet Sakallı</i></p>
@@ -1890,25 +1909,6 @@ author_profile: true
                 <div>
                     <a href="https://arxiv.org/abs/2612.13089v1" target="_blank">View on arXiv</a>
                     <a href="https://arxiv.org/pdf/2612.13089v1" target="_blank">PDF</a>
-                </div>
-                <hr>
-            </div>
-            
-            <div>
-                <h3>A generalized complexity formalism for (n+2)-dimensional spacetime</h3>
-                <div>
-                    <p><i>Bikramarka S. Choudhury, Shyam Das, Megandhren Govender, Kevin Reddy, Farook Rahaman</i></p>
-                    <p><b>Published: 2026-12-08</b></p>
-                </div>
-                <div>
-            <p>Categories: gr-qc</p>
-                </div>
-                <div>
-                    <p>In this work, we extend Herreras concept of complexity for spherically symmetric self gravitating static fluid distributions to arbitrary higher dimensions.</p>
-                </div>
-                <div>
-                    <a href="https://arxiv.org/abs/2612.13062v1" target="_blank">View on arXiv</a>
-                    <a href="https://arxiv.org/pdf/2612.13062v1" target="_blank">PDF</a>
                 </div>
                 <hr>
             </div>
