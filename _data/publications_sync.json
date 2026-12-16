@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "ORCID + OpenAlex",
   "works": [
+    {
+      "title": "Regular Fluid of Strings Black Hole With Non‐Trivial Core and Asymptotic Structure by Gravitational Decoupling",
+      "journal": "Fortschritte der Physik",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "is_open_access": true,
+      "doi": "https://doi.org/10.1002/prop.70180"
+    },
     {
       "title": "Traversable wormholes from a smoothed string fluid in 4D Einstein–Gauss–Bonnet gravity",
       "journal": "Annals of Physics",
@@ -41,14 +49,6 @@
       "publication_date": "2026-03-12",
       "is_open_access": true,
       "doi": "https://doi.org/10.1103/7wsg-k9t6"
-    },
-    {
-      "title": "Regular Fluid of Strings Black Hole With Non‐Trivial Core and Asymptotic Structure by Gravitational Decoupling",
-      "journal": "Fortschritte der Physik",
-      "year": 2026,
-      "publication_date": "2026-01-01",
-      "is_open_access": false,
-      "doi": "https://doi.org/10.1002/prop.70180"
     },
     {
       "title": "Scalar bosons in the context of gravity’s rainbow in the double defect spacetime",
