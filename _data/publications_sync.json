@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-26",
   "source": "ORCID + OpenAlex",
   "works": [
     {
       "title": "Regular Fluid of Strings Black Hole With Non‐Trivial Core and Asymptotic Structure by Gravitational Decoupling",
       "journal": "Fortschritte der Physik",
       "year": 2026,
-      "publication_date": "2026-12-01",
+      "publication_date": "2026-12-14",
       "is_open_access": true,
       "doi": "https://doi.org/10.1002/prop.70180"
     },
@@ -174,7 +174,7 @@
       "title": "Kiselev black holes in f(R, T) gravity",
       "journal": "General Relativity and Gravitation",
       "year": 2023,
-      "publication_date": "2023-08-01",
+      "publication_date": "2023-08-22",
       "is_open_access": true,
       "doi": "https://doi.org/10.1007/s10714-023-03138-z"
     },
@@ -222,7 +222,7 @@
       "title": "On black holes surrounded by a fluid of strings in Rastall gravity",
       "journal": "General Relativity and Gravitation",
       "year": 2022,
-      "publication_date": "2022-09-01",
+      "publication_date": "2022-09-16",
       "is_open_access": false,
       "doi": "https://doi.org/10.1007/s10714-022-02993-6"
     },
@@ -286,7 +286,7 @@
       "title": "Scalar bosons with Coulomb potentials in a cosmic string background: scattering and bound states",
       "journal": "The European Physical Journal Plus",
       "year": 2020,
-      "publication_date": "2020-01-01",
+      "publication_date": "2020-01-08",
       "is_open_access": true,
       "doi": "https://doi.org/10.1140/epjp/s13360-019-00062-7"
     },
@@ -294,7 +294,7 @@
       "title": "Effects of quantum corrections on the criticality and efficiency of black holes surrounded by a perfect fluid",
       "journal": "The European Physical Journal C",
       "year": 2019,
-      "publication_date": "2019-11-01",
+      "publication_date": "2019-11-20",
       "is_open_access": true,
       "doi": "https://doi.org/10.1140/epjc/s10052-019-7482-0"
     },
@@ -302,7 +302,7 @@
       "title": "Electrostatic self-interaction of a charged particle in the space-time of a cosmic string in the context of gravity’s rainbow",
       "journal": "General Relativity and Gravitation",
       "year": 2019,
-      "publication_date": "2019-11-01",
+      "publication_date": "2019-11-13",
       "is_open_access": true,
       "doi": "https://doi.org/10.1007/s10714-019-2633-z"
     },
@@ -310,7 +310,7 @@
       "title": "Fermions in the Rindler spacetime",
       "journal": "International Journal of Geometric Methods in Modern Physics",
       "year": 2019,
-      "publication_date": "2019-09-01",
+      "publication_date": "2019-09-06",
       "is_open_access": true,
       "doi": "https://doi.org/10.1142/s0219887819501408"
     },
@@ -334,7 +334,7 @@
       "title": "Relativistic quantum motion of spin-0 particles under the influence of noninertial effects in the cosmic string spacetime",
       "journal": "The European Physical Journal C",
       "year": 2018,
-      "publication_date": "2018-01-01",
+      "publication_date": "2018-01-10",
       "is_open_access": true,
       "doi": "https://doi.org/10.1140/epjc/s10052-017-5476-3"
     },
@@ -342,7 +342,7 @@
       "title": "Scalar bosons under the influence of noninertial effects in the cosmic string spacetime",
       "journal": "The European Physical Journal C",
       "year": 2017,
-      "publication_date": "2017-03-01",
+      "publication_date": "2017-03-23",
       "is_open_access": true,
       "doi": "https://doi.org/10.1140/epjc/s10052-017-4732-x"
     },
@@ -350,7 +350,7 @@
       "title": "Dirac equation and the Melvin metric",
       "journal": "The European Physical Journal C",
       "year": 2016,
-      "publication_date": "2016-10-01",
+      "publication_date": "2016-10-20",
       "is_open_access": true,
       "doi": "https://doi.org/10.1140/epjc/s10052-016-4409-x"
     }
