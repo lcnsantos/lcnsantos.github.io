@@ -679,25 +679,6 @@ author_profile: true
             </div>
             
             <div>
-                <h3>State-Dependent Terms in Generalized Entropy and Violation of Quantum Focusing</h3>
-                <div>
-                    <p><i>Arvin Shahbazi-Moghaddam, Patrick Duy Tran</i></p>
-                    <p><b>Published: 2026-12-23</b></p>
-                </div>
-                <div>
-            <p>Categories: hep-th</p>
-                </div>
-                <div>
-                    <p>We show that the quantum focusing conjecture (QFC) fails in the Minkowski vacuum of brane-world gravity: for a sphere, null deformations that vanish at a point increase the quantum expansion there. The violation occurs for spheres of any size, so it can be realized within local effective field theory. We trace the violation to new state-dependent terms in the generalized entropy, which couple the geometry of the entangling surface to the shape dependence of the von Neumann entropy. These terms invalidate the standard argument that focusing at undeformed points follows from strong subadditivity. We briefly discuss their origin in matter-gravity couplings in the effective action and how to study them in more general theories.</p>
-                </div>
-                <div>
-                    <a href="https://arxiv.org/abs/2612.39793v1" target="_blank">View on arXiv</a>
-                    <a href="https://arxiv.org/pdf/2612.39793v1" target="_blank">PDF</a>
-                </div>
-                <hr>
-            </div>
-            
-            <div>
                 <h3>Generalized Symmetries and Soft Gravitons</h3>
                 <div>
                     <p><i>Saba Etezad-Razavi, Jaipratap Singh Grewal, Austin Joyce, Eric Y. Yang</i></p>
@@ -712,6 +693,25 @@ author_profile: true
                 <div>
                     <a href="https://arxiv.org/abs/2612.39790v1" target="_blank">View on arXiv</a>
                     <a href="https://arxiv.org/pdf/2612.39790v1" target="_blank">PDF</a>
+                </div>
+                <hr>
+            </div>
+            
+            <div>
+                <h3>State-Dependent Terms in Generalized Entropy and Violation of Quantum Focusing</h3>
+                <div>
+                    <p><i>Arvin Shahbazi-Moghaddam, Patrick Duy Tran</i></p>
+                    <p><b>Published: 2026-12-23</b></p>
+                </div>
+                <div>
+            <p>Categories: hep-th</p>
+                </div>
+                <div>
+                    <p>We show that the quantum focusing conjecture (QFC) fails in the Minkowski vacuum of brane-world gravity: for a sphere, null deformations that vanish at a point increase the quantum expansion there. The violation occurs for spheres of any size, so it can be realized within local effective field theory. We trace the violation to new state-dependent terms in the generalized entropy, which couple the geometry of the entangling surface to the shape dependence of the von Neumann entropy. These terms invalidate the standard argument that focusing at undeformed points follows from strong subadditivity. We briefly discuss their origin in matter-gravity couplings in the effective action and how to study them in more general theories.</p>
+                </div>
+                <div>
+                    <a href="https://arxiv.org/abs/2612.39793v1" target="_blank">View on arXiv</a>
+                    <a href="https://arxiv.org/pdf/2612.39793v1" target="_blank">PDF</a>
                 </div>
                 <hr>
             </div>
