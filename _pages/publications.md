@@ -6,6 +6,10 @@ author_profile: true
 ---
 
 <ol>
+  <li><a href="https://doi.org/10.1142/S0218271826500860" target="_blank">Thermodynamics and quasinormal modes of the regular Dymnikova-Letelier black hole</a><br>
+      <strong>JOURNAL:</strong> International Journal of Modern Physics D<br>
+      <strong>Year:</strong> 2026
+  </li>
   <li><a href="https://doi.org/10.1002/prop.70180" target="_blank">Regular Fluid of Strings Black Hole With Non‐Trivial Core and Asymptotic Structure by Gravitational Decoupling</a><br>
       <strong>JOURNAL:</strong> Fortschritte der Physik<br>
       <strong>Year:</strong> 2026
